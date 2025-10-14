@@ -1,0 +1,43 @@
+Metadata-Version: 2.4
+Name: trend-idea-gen
+Version: 1.0.0
+Summary: Generate coding project ideas from GitHub trends.
+Home-page: https://github.com/johnkravin9-design/trend-idea-gen
+Author: john kravin
+Author-email: johnkravin9@gmail.com
+License: MIT
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: requests>=2.25.0
+Requires-Dist: click>=8.0.0
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: home-page
+Dynamic: license
+Dynamic: license-file
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
+
+# trend-idea-gen
+
+A command-line tool to generate coding project ideas based on trending GitHub repositories. Perfect for developers seeking inspiration!
+
+[![PyPI version](https://badge.fury.io/py/trend-idea-gen.svg)](https://badge.fury.io/py/trend-idea-gen)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+## Features
+- Fetch trending repos from GitHub API.
+- Generate unique project ideas by combining trends.
+- Customizable: Filter by language, number of ideas.
+- Lightweight and easy to install.
+
+## Installation
+Install via pip:https://github.com/johnkravin9-design/trend-idea-Gen.git

@@ -1,0 +1,11 @@
+LICENSE
+README.md
+setup.py
+ideagen/__init__.py
+ideagen/main.py
+trend_idea_gen.egg-info/PKG-INFO
+trend_idea_gen.egg-info/SOURCES.txt
+trend_idea_gen.egg-info/dependency_links.txt
+trend_idea_gen.egg-info/entry_points.txt
+trend_idea_gen.egg-info/requires.txt
+trend_idea_gen.egg-info/top_level.txt
